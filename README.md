@@ -1,3 +1,4 @@
-My personal collection of simple WebGames that I created, all in one website!
+# About
+All of my personal projects, collected on one website.
 
-Link: https://greenfootgames.github.io/
+> Link: https://noodles86.github.io/
