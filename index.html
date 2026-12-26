@@ -1,32 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GreenFootGames' House of WebGames</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Ákos Csenki, developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Sora:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Welcome to GreenFootGames' House of WebGames!</h1>
-        <p>Feel free to try out these little games I made with Javascript</p>
-    </header>
-    <main>
-        <ul>
-            <li>
-                <a href="whack-a-mole/index.html">Whack-A-Mole</a>
-            </li>
-            <li>
-                <a href="memory-game/index.html">Memory Game</a>
-            </li>
-            <li>
-                <a href="is-even/index.html">IsEvenAPI</a>
-            </li>
-        </ul>
-    </main>
-    <footer>
-        <span>&copy; 2025 GreenFootGames Inc.</span>
-    </footer>
+<div class="wrap">
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Hi, I’m Ákos Csenki.</h1>
+    <p>I’m an IT student exploring all kinds of development fields</p>
+    <a class="button" href="#projects">See my projects</a>
+  </header>
+
+  <main>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div id="list" class="grid"></div>
+      <noscript><p>Turn on JavaScript to see the projects.</p></noscript>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>I like making things that are pleasant to use.</p>
+      <ul class="chips">
+        <li>C#</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Flutter/Dart</li><li>Kotlin</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Want to work together or just say hello?</p>
+      <a class="button" href="mailto:akos.csenki@gmail.com">Email me</a>
+      <a class="button ghost" href="https://github.com/akoscsenki-dev">GitHub</a>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Ákos Csenki</footer>
+</div>
+<script src="script.js"></script>
 </body>
 </html>
