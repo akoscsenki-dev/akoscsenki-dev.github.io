@@ -1,76 +1,19 @@
-* {
-    margin: 0px;
-    padding: 0px;
-}
-
-body {
-    background-color: rgb(34, 101, 63);
-    color: rgb(188, 167, 44);
-    font-family: 'Press Start 2P', cursive;
-}
-
-header {
-    width: 600px;
-    text-align: center;
-    margin: 20px auto;
-    padding: 20px;
-    border: 5px rgb(13, 61, 11) solid;
-    border-radius: 10px;
-}
-
-main {
-    display: flex;
-    flex-wrap: wrap;
-    margin: 5px 30px;
-    text-align: center;
-}
-
-textarea {
-    font-size:large;
-    background-color: rgb(39, 135, 81);
-    border: 5px rgb(13, 61, 11) solid;
-    padding: 30px;
-    color: rgb(188, 167, 44);
-    font-family: 'Press Start 2P', cursive;
-    resize: none;
-}
-
-button {
-    margin: 30px auto;
-    width: 360px;
-    height: 150px;
-    font-size: xx-large;
-    color: rgb(188, 167, 44);
-    background-color: rgb(34, 101, 63);
-    border: 5px rgb(13, 61, 11) solid;
-    font-family: 'Press Start 2P', cursive;
-    border-radius: 25px;
-
-}
-
-button:hover {
-    background-color: rgb(39, 135, 81);
-}
-
-span {
-    width: 33%;
-    margin: auto;
-    font-size: xx-large;
-}
-
-p {
-    display: none;
-    width: 100%;
-    margin: auto;
-    border: 5px rgb(188, 167, 44) solid;
-    padding: 30px;
-}
-
-img {
-    position: absolute;
-    top: 0;
-    margin: 30px;
-    width: 70px;
-    image-rendering: crisp-edges;
-
-}
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Press+Start+2P&display=swap');
+:root { color-scheme:dark; --base:#181521; --panel:#282235; --panel2:#352a45; --mauve:#cba6f7; --pink:#f5c2e7; --text:#f2eaf8; --muted:#b7a9c8; --border:#57436b; }
+* { box-sizing:border-box; }
+body { min-height:100vh; margin:0; padding:28px 20px 50px; color:var(--text); font-family:'Nunito',sans-serif; background:radial-gradient(ellipse at 50% 0%,#704a8b3d,transparent 42%),var(--base); }
+header { width:min(760px,100%); margin:0 auto 28px; padding:25px; text-align:center; background:linear-gradient(145deg,#30263f,#241d30); border:1px solid var(--border); border-radius:20px; box-shadow:0 12px 35px #09071166; }
+h1 { margin:0; color:var(--mauve); font:clamp(16px,2.6vw,23px)/1.8 'Press Start 2P',monospace; text-shadow:0 3px 0 #79549b; }
+main { position:relative; display:grid; grid-template-columns:minmax(90px,.65fr) minmax(180px,1.5fr) minmax(90px,.65fr); grid-template-rows:auto auto auto; align-items:center; gap:20px; width:min(900px,100%); margin:0 auto; padding:46px 34px 34px; background:linear-gradient(145deg,#30263f,#241d30); border:1px solid var(--border); border-radius:24px; box-shadow:0 18px 50px #09071188,inset 0 1px #ffffff0d; }
+main > a { position:absolute; top:18px; left:18px; }
+main > a img { width:42px; height:42px; object-fit:contain; padding:9px; background:var(--panel2); border:1px solid var(--border); border-radius:13px; }
+main > span { display:flex; align-items:center; justify-content:center; min-height:105px; padding:12px; color:var(--pink); background:#211b2c; border:1px solid #74578d; border-radius:17px; font:clamp(10px,1.5vw,14px)/1.9 'Press Start 2P',monospace; text-align:center; white-space:pre-line; }
+#this-number { grid-column:1; grid-row:1; }
+textarea { grid-column:2; grid-row:1; width:100%; min-height:220px; padding:20px; resize:vertical; color:var(--text); background:#1d1928; border:2px solid #70558a; border-radius:16px; outline:none; font:600 1.1rem/1.6 'Nunito',sans-serif; transition:border-color .2s,box-shadow .2s; }
+textarea:focus { border-color:var(--mauve); box-shadow:0 0 0 4px #cba6f729; }
+#answer { grid-column:3; grid-row:1; }
+button { grid-column:2; grid-row:2; justify-self:center; width:min(100%,300px); min-height:64px; margin:0; color:#21182c; background:linear-gradient(180deg,#e0c0ff,#cba6f7); border:0; border-radius:16px; box-shadow:0 6px 0 #8e6ab7,0 12px 24px #09071166; font:12px 'Press Start 2P',monospace; cursor:pointer; transition:transform .15s,filter .15s,box-shadow .15s; }
+button:hover { filter:brightness(1.08); transform:translateY(-2px); box-shadow:0 8px 0 #8e6ab7,0 15px 28px #09071166; }
+button:active { transform:translateY(4px); box-shadow:0 2px 0 #8e6ab7; }
+#ad { grid-column:1/-1; display:none; width:100%; margin:0; padding:18px 20px; color:var(--muted); background:#211b2c; border:1px dashed #70558a; border-radius:14px; text-align:center; line-height:1.6; }
+@media(max-width:650px) { body{padding:18px 12px;} header{margin-bottom:18px;} main{grid-template-columns:1fr 1fr;gap:14px;padding:70px 18px 22px;} #this-number{grid-column:1;grid-row:1;} textarea{grid-column:1/-1;grid-row:2;min-height:180px;} #answer{grid-column:2;grid-row:1;} button{grid-column:1/-1;grid-row:3;} #ad{grid-column:1/-1;} }

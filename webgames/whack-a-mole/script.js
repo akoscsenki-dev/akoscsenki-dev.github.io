@@ -14,7 +14,7 @@ document.addEventListener("DOMContentLoaded", function() {
 })
 
 function Game(moleTiles) {
-    time = 30;
+    let time = 30;
     const timer = document.getElementById("timer");
     const pointCounter = document.getElementById("score");
     pointCounter.innerText = "Points: 0";
