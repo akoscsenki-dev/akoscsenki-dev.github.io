@@ -16,7 +16,7 @@ const projects = [
     text: "Small browser games made with HTML, CSS and JavaScript."
   },
   {
-    url: `https://github.com/akoscsenki-dev/mauveppuccin-nvim-conf`,
+    url: `https://github.com/akoscsenki-dev/mauveppuccin-nvim-config`,
     name: "Mauveppuccin Neovim Config",
     color: "#a6e3a1",
     text: "My editor setup, plugins and key bindings."
