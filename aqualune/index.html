@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aqualune: offline hydration tracker</title>
+<meta name="description" content="A fully offline hydration tracker for Android and iOS.">
+<link rel="icon" href="screenshots/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0b1d3a;--tide:#163763;--moon:#eef4ff;--mist:#a9bddb;--water:#7fd4e8}
+*{box-sizing:border-box;margin:0}
+body{background:var(--night);color:var(--moon);font:300 1.1rem/1.7 Jost,system-ui,sans-serif}
+main,footer{max-width:62rem;margin:auto;padding:0 1.25rem}
+header{text-align:center;padding:4rem 1.25rem 9rem;position:relative;overflow:hidden}
+header svg{position:absolute;left:0;bottom:-1px;width:100%;height:6rem;fill:var(--tide)}
+.icon{width:128px;height:128px;margin:auto;border-radius:28%;background:var(--tide);overflow:hidden;display:grid;place-items:center}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h1{font:400 clamp(4rem,16vw,8rem)/1.4 Parisienne,cursive}
+h2{font:400 2.6rem/1.3 Parisienne,cursive;color:var(--water);margin-bottom:1rem}
+header p{color:var(--mist);max-width:30rem;margin:auto}
+.btn{display:inline-block;margin-top:1.5rem;padding:.7rem 1.6rem;border-radius:99px;background:var(--water);color:var(--night);font-weight:500;text-decoration:none}
+a:focus-visible{outline:3px solid var(--moon);outline-offset:3px}
+section{padding:3.5rem 0}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));gap:1.25rem}
+.shot{aspect-ratio:9/19.5;border:2px solid var(--tide);border-radius:1.5rem;overflow:hidden;position:relative;display:grid;place-items:center;color:var(--mist)}
+.shot img{position:absolute;inset:0}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.5rem 3rem}
+dt{font-weight:500}
+dd{color:var(--mist)}
+footer{padding-block:2rem;border-top:1px solid var(--tide);color:var(--mist);font-size:.95rem}
+footer a{color:var(--water)}
+</style>
+</head>
+<body>
+<header>
+  <div class="icon"><img src="screenshots/icon.webp" alt="Aqualune icon" onerror="this.replaceWith('Icon')"></div>
+  <h1>Aqualune</h1>
+  <p>A calm, fully offline hydration tracker for Android and iOS.</p>
+  <a class="btn" href="https://github.com/akoscsenki-dev/aqualune">View on GitHub</a>
+  <svg viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50C200 0 400 100 600 50S1000 0 1200 50V100H0Z"/></svg>
+</header>
+<main>
+  <section>
+    <h2>Take a look</h2>
+    <div class="shots">
+      <div class="shot">Onboarding<img src="screenshots/onboarding.png" alt="Onboarding screen" onerror="this.remove()"></div>
+      <div class="shot">Home<img src="screenshots/home.png" alt="Home screen" onerror="this.remove()"></div>
+      <div class="shot">Themes<img src="screenshots/themes.png" alt="Theme picker" onerror="this.remove()"></div>
+      <div class="shot">Reminders<img src="screenshots/reminders.png" alt="Reminder settings" onerror="this.remove()"></div>
+    </div>
+  </section>
+  <section>
+    <h2>What it does</h2>
+    <dl>
+      <div><dt>Your cup sizes</dt><dd>Log a drink with a tap, add your own cups, and undo from your history.</dd></div>
+      <div><dt>A daily goal</dt><dd>Optional onboarding estimates your recommended intake. Metric units only for now.</dd></div>
+      <div><dt>Reminders</dt><dd>Every 1 to 9 hours, with quiet periods whenever you need them.</dd></div>
+      <div><dt>Your colors</dt><dd>Built-in themes or your own hex color, in light and dark mode.</dd></div>
+      <div><dt>Private</dt><dd>Works offline. Your data stays on your device.</dd></div>
+    </dl>
+  </section>
+</main>
+<footer>© 2027 akoscsenki-dev. Licensed under <a href="https://github.com/akoscsenki-dev/aqualune/blob/main/LICENSE">GPL-3.0</a>. The intake goal is an estimate, not medical advice.</footer>
+</body>
+</html>

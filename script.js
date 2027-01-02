@@ -4,10 +4,10 @@ const DOMAIN = "https://akoscsenki-dev.github.io";
 // Add projects here.
 const projects = [
   {
-    url: `${DOMAIN}/hydration/`,
-    name: "Hydration app",
+    url: `${DOMAIN}/aqualune/`,
+    name: "Aqualune",
     color: "#89dceb",
-    text: "A cross-platform app for tracking your daily water goal."
+    text: "A stylistic offline hydration app for iOS and Android"
   },
   {
     url: `${DOMAIN}/webgames/`,
@@ -19,7 +19,7 @@ const projects = [
     url: `https://github.com/akoscsenki-dev/mauveppuccin-nvim-config`,
     name: "Mauveppuccin Neovim Config",
     color: "#a6e3a1",
-    text: "My editor setup, plugins and key bindings."
+    text: "A Catppuccin Mauve-themed opinionated neovim configuration"
   },
 ];
 
